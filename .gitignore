@@ -1,0 +1,23 @@
+node_modules/
+dist/
+dist-ssr/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local development and temporary files
+backend/.agents/
+backend/resetPassword.js
+backend/src/*.backup
+frontend/src/**/*.backup
+
+# Dependency archives
+frontend/node_modules*.zip
+
+# Prisma AI skills metadata
+backend/skills-lock.json
